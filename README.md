@@ -12,6 +12,13 @@
   <a href="https://cronos.build/cv-cronos.pdf"><img src="https://img.shields.io/badge/CV-PDF-e11d48?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"></a>
 </p>
 
+<p>
+  <img src="https://img.shields.io/badge/Svelte%205-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun">
+</p>
+
 </div>
 
 ---
@@ -24,19 +31,27 @@ Code source du portfolio personnel : interface réactive Svelte 5, polices auto-
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td align="center" valign="top">
       <a href="https://zenithbot.app">
-        <img src="docs/zenith_hero.webp" alt="Zenith" width="100%">
+        <img src="docs/zenith_hero.webp" alt="Zenith" width="380">
       </a>
       <br><strong><a href="https://zenithbot.app">Zenith</a></strong><br>
-      <sub>Administration &amp; sécurité Discord · Rust, SvelteKit, PostgreSQL, Redis</sub>
+      <sub>Administration &amp; sécurité Discord</sub><br><br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+      <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
     </td>
-    <td width="50%" align="center" valign="top">
+    <td align="center" valign="top">
       <a href="https://github.com/cronos-neo/undertale-fr">
-        <img src="docs/undertale_patcher.webp" alt="Undertale FR" width="100%">
+        <img src="docs/undertale_patcher.webp" alt="Undertale FR" width="380">
       </a>
       <br><strong><a href="https://github.com/cronos-neo/undertale-fr">Undertale FR</a></strong><br>
-      <sub>Monorepo unifié : Patcheur Rust (AppImage / EXE), Portail Tailwind v4 &amp; Studio SQLite</sub>
+      <sub>Patcheur Rust, Portail SvelteKit &amp; Studio SQLite</sub><br><br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+      <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit">
+      <img src="https://img.shields.io/badge/Tailwind%20v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
     </td>
   </tr>
 </table>
